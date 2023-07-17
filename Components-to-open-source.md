@@ -1,55 +1,55 @@
 [Vincent Fretin](https://github.com/sponsors/vincentfretin) worked for a year on some experiences like this [cars showroom](https://allocola.com/amplitude) and developed lots of A-Frame components along the way. Most of the fixes and new features to existing components were contributed to the existing repositories already. There is a lot of components that could be open sourced for you to use in your existing projects if there is enough monthly sponsors to work on it. You can find some of tasks you can sponsor on the [board](https://github.com/c-frame/sponsorship).
 
 Here is a non exhausting list of components that are used in the above experiences:
+- [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
+- [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider)
+- [aframe-blink-controls](https://github.com/jure/aframe-blink-controls)
 - aframe-extras's movement-controls (gamepad,keyboard,nipple)
-- physx
-- networked-aframe with naf-janus-adapter
-- aframe-blink-controls
-- @fern-solutions/aframe-mirror
+- agent-movement (new) using aframe-extras's pathfinding
+- ai-agent (new)
+- animation-buttons (new)
+- animation-mixer
+- attach-to-bone (new)
+- attach-to-mediaframe (new)
+- audio-analyzer (new)
+- billboard (new)
+- change-room (new)
+- change-scene (new)
+- close-modal-on (new)
+- cursor-teleport (with some changes)
 - environment
 - environment-settings (new)
-- ai-agent (new)
-- agent-movement (new) using aframe-extras's pathfinding
-- aabb-collider
-- attach-to-mediaframe (new)
-- attach-to-bone (new)
-- htmlmesh (with all my draft PRs)
-- animation-mixer
-- animation-buttons (new)
-- audio-analyzer (new)
-- cursor-teleport (with some changes)
-- exit-on
 - event-set
-- change-scene (new)
-- change-room (new)
-- teleporter (new)
-- move-to-waypoint (new)
+- exit-on
+- gtlf-model (modified to clean up resources, supports loading some hubs extensions like waypoint, nav-mesh, media-frame, uv-scroll, loop-animation, environment-settings, lightmaps and reflection-probe for now)
+- handy-controls
 - haptics (with a change to support handy-controls, using it on htmlmesh buttons on hover)
-- open-url-on-click (new)
+- htmlmesh (with all my draft PRs)
+- instanced-mesh (used automatically when you use gltf-model with the same url)
 - layers
 - load360onclick (new)
 - look-at
+- material-values (new, used for color configurator)
+- media-frame (new)
+- move-to-waypoint (new)
+- networked-aframe with naf-janus-adapter
+- networked-video-source (heavily modified, for screen share on a 2d media-frame)
 - object-info-panel (new)
 - open-modal-on (new)
-- close-modal-on (new)
+- open-url-on-click (new)
 - orbit-controls
-- point-cloud (new)
-- material-values (new, used for color configurator)
-- billboard (new)
 - particle-fire (new, [sponsor it](https://github.com/c-frame/sponsorship/issues/7))
+- physx
 - player-info/character-controller to handle avatar animations
+- point-cloud (new)
 - rounded (used for nametag with the fix to center the text)
+- scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
 - simple-navmesh-constraint
 - simple-water (new)
 - sphere-collider
 - stereo (used via the load360onclick component, supports also stereo image top/bottom)
+- teleporter (new)
+- uv-scroll (new)
 - vox-model (new)
 - waypoint (new)
-- media-frame (new)
-- uv-scroll (new)
-- handy-controls
-- instanced-mesh (used automatically when you use gltf-model with the same url)
-- networked-video-source (heavily modified, for screen share on a 2d media-frame)
-- scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
-- gtlf-model (modified to clean up resources, supports loading some hubs extensions like waypoint, nav-mesh, media-frame, uv-scroll, loop-animation, environment-settings, lightmaps and reflection-probe for now)
