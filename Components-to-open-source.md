@@ -1,6 +1,7 @@
 [Vincent Fretin](https://github.com/sponsors/vincentfretin) worked on some experiences like this [cars showroom](https://allocola.com/amplitude) and developed lots of A-Frame components along the way. Most of the fixes and new features to existing components were contributed to the existing repositories already. There is a lot of components that could be open sourced for you to use in your existing projects if there is enough monthly sponsors to work on it. You can find some of the tasks you can sponsor on the [board](https://github.com/c-frame/sponsorship).
 
-Here is list of components that are used in the above experiences:
+Here is list of components that are used in the above experiences.
+
 - [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
 - [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider)
 - [aframe-blink-controls](https://github.com/jure/aframe-blink-controls)
@@ -11,7 +12,7 @@ Here is list of components that are used in the above experiences:
 - [animation-mixer](https://github.com/c-frame/aframe-extras)
 - attach-to-bone (new)
 - attach-to-mediaframe (new)
-- audio-analyzer (new)
+- audio-analyzer (new, modified hubs code)
 - billboard (new)
 - change-room (new)
 - change-scene (new)
@@ -46,10 +47,12 @@ Here is list of components that are used in the above experiences:
 - scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
 - [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
-- simple-water (new)
+- simple-water (new, hubs code)
 - [sphere-collider](https://github.com/c-frame/aframe-extras/tree/master) used to exit VR with hands
 - [stereo](https://github.com/oscarmarinmiro/aframe-stereo-component) (used via the load360onclick component, supports also stereo image top/bottom, [see changes](https://github.com/oscarmarinmiro/aframe-stereo-component/pulls/vincentfretin))
 - teleporter (new)
-- uv-scroll (new)
+- uv-scroll (new, modified hubs code)
 - vox-model (new)
 - waypoint (new)
+
+Note that some new components may depend on a solidjs signal used with the UI so may not be easily open sourced in a separate repo.
