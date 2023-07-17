@@ -4,7 +4,7 @@ Here is a non exhausting list of components that are used in the above experienc
 - [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
 - [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider)
 - [aframe-blink-controls](https://github.com/jure/aframe-blink-controls)
-- aframe-extras's movement-controls (gamepad,keyboard,nipple)
+- [aframe-extras's movement-controls (gamepad,keyboard,nipple)](https://github.com/c-frame/aframe-extras)
 - agent-movement (new) using aframe-extras's pathfinding
 - ai-agent (new)
 - animation-buttons (new)
@@ -17,38 +17,38 @@ Here is a non exhausting list of components that are used in the above experienc
 - change-scene (new)
 - close-modal-on (new)
 - cursor-teleport (with some changes)
-- environment
+- [environment](https://github.com/supermedium/aframe-environment-component)
 - environment-settings (new)
-- event-set
-- exit-on
-- gtlf-model (modified to clean up resources, supports loading some hubs extensions like waypoint, nav-mesh, media-frame, uv-scroll, loop-animation, environment-settings, lightmaps and reflection-probe for now)
-- handy-controls
-- haptics (with a change to support handy-controls, using it on htmlmesh buttons on hover)
-- htmlmesh (with all my draft PRs)
-- instanced-mesh (used automatically when you use gltf-model with the same url)
-- layers
+- [event-set](https://github.com/supermedium/superframe/tree/master/components/event-set)
+- [exit-on](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/blob/49bc9904b47cef4d456ce154c0a98f239cf55983/main.js#L69-L81), used to exit VR with hands
+- gtlf-model ([modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint, nav-mesh, media-frame, uv-scroll, loop-animation, environment-settings, lightmaps and reflection-probe for now)
+- [handy-controls](https://github.com/AdaRoseCannon/handy-work)
+- [haptics](https://github.com/supermedium/superframe/tree/master/components/haptics) (with a change to support handy-controls, using it on htmlmesh buttons on hover)
+- [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs)
+- [instanced-mesh](https://github.com/diarmidmackenzie/instanced-mesh) (used automatically when you use gltf-model with the same url)
+- [layers][https://github.com/bryik/aframe-layers-component) (modified to make it recursive with el.object3D.traverse, this is needed for a gltf-model, also listen to object3dset to update again.)
 - load360onclick (new)
-- look-at
-- material-values (new, used for color configurator)
+- [look-at](https://github.com/supermedium/superframe/tree/master/components/look-at)
+- [material-values](https://github.com/akbartus/A-Frame-Component-GLTF-Manipulator/issues/2) (new, used for color selector)
 - media-frame (new)
 - move-to-waypoint (new)
-- networked-aframe with naf-janus-adapter
+- [networked-aframe](https://github.com/networked-aframe/networked-aframe) with [naf-janus-adapter](https://github.com/networked-aframe/naf-janus-adapter)
 - networked-video-source (heavily modified, for screen share on a 2d media-frame)
 - object-info-panel (new)
 - open-modal-on (new)
 - open-url-on-click (new)
-- orbit-controls
+- [orbit-controls](https://github.com/supermedium/superframe/tree/master/components/orbit-controls)
 - particle-fire (new, [sponsor it](https://github.com/c-frame/sponsorship/issues/7))
-- physx
+- [physx](https://github.com/c-frame/physx)
 - player-info/character-controller to handle avatar animations
 - point-cloud (new)
-- rounded (used for nametag with the fix to center the text)
+- [rounded](https://github.com/etiennepinchon/aframe-rounded) (used for nametag with [the fix to center the text](https://github.com/etiennepinchon/aframe-rounded/issues/1))
 - scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
-- simple-navmesh-constraint
+- [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
 - simple-water (new)
-- sphere-collider
-- stereo (used via the load360onclick component, supports also stereo image top/bottom)
+- [sphere-collider](https://github.com/c-frame/aframe-extras/tree/master) used to exit VR with hands
+- [stereo](https://github.com/oscarmarinmiro/aframe-stereo-component) (used via the load360onclick component, supports also stereo image top/bottom, [see changes](https://github.com/oscarmarinmiro/aframe-stereo-component/pulls/vincentfretin))
 - teleporter (new)
 - uv-scroll (new)
 - vox-model (new)
