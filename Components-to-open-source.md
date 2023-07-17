@@ -25,7 +25,7 @@ Here is list of components that are used in the above experiences.
 - gtlf-model [modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint (my own implementation), nav-mesh (using simple-navmesh-constraint), media-frame (my own implementation), uv-scroll (hubs code modified to work with aframe system), loop-animation (simplified hubs implementation), environment-settings (my own implementation with some hubs code), lightmaps and reflection-probe (hubs code + hubs threejs patch)
 - [handy-controls](https://github.com/AdaRoseCannon/handy-work)
 - [haptics](https://github.com/supermedium/superframe/tree/master/components/haptics) (with a change to support handy-controls, using it on htmlmesh buttons on hover)
-- [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs)
+- [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs, you can sponsor me so I can finish the [hover PR](https://github.com/c-frame/sponsorship/issues/11) and the [text wrapping PR](https://github.com/c-frame/sponsorship/issues/12))
 - [instanced-mesh](https://github.com/diarmidmackenzie/instanced-mesh) (used automatically when you use gltf-model with the same url)
 - [layers](https://github.com/bryik/aframe-layers-component) (modified to make it recursive with el.object3D.traverse, this is needed for a gltf-model, also listen to object3dset to update again.)
 - load360onclick (new)
