@@ -16,7 +16,7 @@ Here is a non exhausting list of components that are used in the above experienc
 - change-room (new)
 - change-scene (new)
 - close-modal-on (new)
-- cursor-teleport (with some changes)
+- [cursor-teleport](https://github.com/c-frame/aframe-cursor-teleport) (with some changes, see the board)
 - [environment](https://github.com/supermedium/aframe-environment-component)
 - environment-settings (new)
 - [event-set](https://github.com/supermedium/superframe/tree/master/components/event-set)
