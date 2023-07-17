@@ -26,7 +26,7 @@ Here is a non exhausting list of components that are used in the above experienc
 - [haptics](https://github.com/supermedium/superframe/tree/master/components/haptics) (with a change to support handy-controls, using it on htmlmesh buttons on hover)
 - [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs)
 - [instanced-mesh](https://github.com/diarmidmackenzie/instanced-mesh) (used automatically when you use gltf-model with the same url)
-- [layers][https://github.com/bryik/aframe-layers-component) (modified to make it recursive with el.object3D.traverse, this is needed for a gltf-model, also listen to object3dset to update again.)
+- [layers](https://github.com/bryik/aframe-layers-component) (modified to make it recursive with el.object3D.traverse, this is needed for a gltf-model, also listen to object3dset to update again.)
 - load360onclick (new)
 - [look-at](https://github.com/supermedium/superframe/tree/master/components/look-at)
 - [material-values](https://github.com/akbartus/A-Frame-Component-GLTF-Manipulator/issues/2) (new, used for color selector)
