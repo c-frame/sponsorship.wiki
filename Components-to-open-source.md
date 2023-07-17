@@ -1,6 +1,6 @@
 [Vincent Fretin](https://github.com/sponsors/vincentfretin) worked for a year on some experiences like this [cars showroom](https://allocola.com/amplitude) and developed lots of A-Frame components along the way. Most of the fixes and new features to existing components were contributed to the existing repositories already. There is a lot of components that could be open sourced for you to use in your existing projects if there is enough monthly sponsors to work on it. You can find some of the tasks you can sponsor on the [board](https://github.com/c-frame/sponsorship).
 
-Here is a non exhausting list of components that are used in the above experiences:
+Here is list of components that are used in the above experiences:
 - [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
 - [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider)
 - [aframe-blink-controls](https://github.com/jure/aframe-blink-controls)
@@ -8,7 +8,7 @@ Here is a non exhausting list of components that are used in the above experienc
 - agent-movement (new) using aframe-extras's pathfinding
 - ai-agent (new)
 - animation-buttons (new)
-- animation-mixer
+- [animation-mixer](https://github.com/c-frame/aframe-extras)
 - attach-to-bone (new)
 - attach-to-mediaframe (new)
 - audio-analyzer (new)
