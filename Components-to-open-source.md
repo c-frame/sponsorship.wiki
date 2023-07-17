@@ -21,7 +21,7 @@ Here is list of components that are used in the above experiences:
 - environment-settings (new)
 - [event-set](https://github.com/supermedium/superframe/tree/master/components/event-set)
 - [exit-on](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/blob/49bc9904b47cef4d456ce154c0a98f239cf55983/main.js#L69-L81), used to exit VR with hands
-- gtlf-model ([modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint, nav-mesh, media-frame, uv-scroll, loop-animation, environment-settings, lightmaps and reflection-probe for now)
+- gtlf-model [modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint (my own implementation), nav-mesh (using simple-navmesh-constraint), media-frame (my own implementation), uv-scroll (hubs code modified to work with aframe system), loop-animation (simplified hubs implementation), environment-settings (my own implementation with some hubs code), lightmaps and reflection-probe (hubs code + hubs threejs patch)
 - [handy-controls](https://github.com/AdaRoseCannon/handy-work)
 - [haptics](https://github.com/supermedium/superframe/tree/master/components/haptics) (with a change to support handy-controls, using it on htmlmesh buttons on hover)
 - [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs)
