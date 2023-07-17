@@ -56,3 +56,10 @@ Here is list of components that are used in the above experiences.
 - waypoint (new)
 
 Note that some new components may depend on a solidjs signal used with the UI so may not be easily open sourced in a separate repo.
+
+About the UI part:
+- [Create a web component to show connected users](https://github.com/networked-aframe/networked-aframe/issues/423) and more...
+
+The long term idea is to have a monthly or annual subscription on my platform to easily create an A-Frame experience with [aframe-editor](https://github.com/c-frame/aframe-editor) and a set of curated aframe components at your disposal. I'll write a list of what is currently available on my platform with documentation when I'll have the editor with save and export working.
+Some advanced features (multiusers with a sfu (currently janus but [livekit with server audio recording soon](https://github.com/c-frame/sponsorship/issues/10)), ai agents with gpt-3.5 and soon gpt-4 with [coqui-tts](https://github.com/c-frame/sponsorship/issues/9), e-learning features, realistic avatars, specialized assets library, blender server baking of your scene) would require a subscription and be hosted on my platform. If you don't need those features, that would be the Free tier (with limited multiusers and limited storage, tts via speechSynthesis api so not working in VR).
+I know some of you want to own the experience and self host it, so for this case, you'll be able to export the experience in aframe html format with released versions of the third party components, so you can self host it and continue working on it in html on glitch if you want, but with simple multiusers with easyrtc, tts via speechSynthesis api. If you need lots of users in your room, you can self host the janus sfu, I open sourced [my janus docker image with documentation](https://github.com/networked-aframe/janus-plugin-sfu/tree/master/docker) already.
