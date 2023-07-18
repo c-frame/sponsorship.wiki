@@ -39,7 +39,7 @@ Here is list of components that are used in the above experiences.
 - open-modal-on (new)
 - open-url-on-click (new)
 - [orbit-controls](https://github.com/supermedium/superframe/tree/master/components/orbit-controls)
-- particle-fire (new, [sponsor it](https://github.com/c-frame/sponsorship/issues/7))
+- particle-fire (new, [1 contribution to three-particle-fire repo](https://github.com/yomotsu/three-particle-fire/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin), [sponsor it](https://github.com/c-frame/sponsorship/issues/7))
 - [physx](https://github.com/c-frame/physx) ([2 contributions](https://github.com/c-frame/physx/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - player-info/character-controller to handle avatar animations
 - point-cloud (new)
