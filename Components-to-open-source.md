@@ -63,7 +63,7 @@ About the UI part:
 
 Models:
 - Scene and lights baking with [blender](https://www.blender.org/) and [hubs-blender-exporter](https://github.com/MozillaReality/hubs-blender-exporter)
-- Avatars fullbody are [AvatarSDK](https://avatarsdk.com) MetaPerson 1.0 
+- Fullbody avatars are generated [AvatarSDK](https://avatarsdk.com) MetaPerson 1.0 from [thispersondoesnotexist](https://thispersondoesnotexist.com/) photos with [mixamo](https://www.mixamo.com/) [converted](https://github.com/c-frame/aframe-extras/issues/423#issuecomment-1432883457) animations
 
 The long term idea is to have a monthly or annual subscription on my platform to easily create an A-Frame experience with [aframe-editor](https://github.com/c-frame/aframe-editor) and a set of curated aframe components at your disposal. I'll write a list of what is currently available on my platform with documentation when I'll have the editor with save and export working.
 
