@@ -5,7 +5,7 @@ Here is list of components that are used in the above experiences.
 - [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
 - [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider) ([6 contributions](https://github.com/supermedium/superframe/pulls?q=is%3Apr+aabb-collider+author%3Avincentfretin+))
 - [aframe-blink-controls](https://github.com/jure/aframe-blink-controls) ([2 contributions](https://github.com/jure/aframe-blink-controls/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
-- [aframe-extras's movement-controls (gamepad,keyboard,nipple)](https://github.com/c-frame/aframe-extras) ([14+ contributions in aframe-extras repo](https://github.com/c-frame/aframe-extras/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
+- [aframe-extras's movement-controls (gamepad,keyboard,nipple)](https://github.com/c-frame/aframe-extras) ([14+ contributions to aframe-extras repo](https://github.com/c-frame/aframe-extras/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - agent-movement (new) using aframe-extras's pathfinding
 - ai-agent (new)
 - animation-buttons (new)
@@ -46,7 +46,7 @@ Here is list of components that are used in the above experiences.
 - [rounded](https://github.com/etiennepinchon/aframe-rounded) (used for nametag with [the fix to center the text](https://github.com/etiennepinchon/aframe-rounded/issues/1))
 - scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
-- [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([7+ contributions in aframe-xr-boilerplate repo](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin),  [sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
+- [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([7+ contributions to aframe-xr-boilerplate repo](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin),  [sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
 - simple-water (new, [hubs code](https://github.com/c-frame/sponsorship/issues/14))
 - [sphere-collider](https://github.com/c-frame/aframe-extras/tree/master) used to exit VR with hands
 - [stereo](https://github.com/oscarmarinmiro/aframe-stereo-component) (used via the load360onclick component, supports also stereo image top/bottom, [see changes](https://github.com/oscarmarinmiro/aframe-stereo-component/pulls/vincentfretin))
