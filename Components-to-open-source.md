@@ -5,7 +5,7 @@ Here is list of components that are used in the above experiences.
 - [@fern-solutions/aframe-mirror](https://github.com/mrxz/fern-aframe-components/tree/main/mirror)
 - [aabb-collider](https://github.com/supermedium/superframe/tree/master/components/aabb-collider) ([6 contributions](https://github.com/supermedium/superframe/pulls?q=is%3Apr+aabb-collider+author%3Avincentfretin+))
 - [aframe-blink-controls](https://github.com/jure/aframe-blink-controls) ([2 contributions](https://github.com/jure/aframe-blink-controls/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
-- [aframe-extras's movement-controls (gamepad,keyboard,nipple)](https://github.com/c-frame/aframe-extras) ([14+ contributions](https://github.com/c-frame/aframe-extras/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
+- [aframe-extras's movement-controls (gamepad,keyboard,nipple)](https://github.com/c-frame/aframe-extras) ([14+ contributions in aframe-extras repo](https://github.com/c-frame/aframe-extras/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - agent-movement (new) using aframe-extras's pathfinding
 - ai-agent (new)
 - animation-buttons (new)
@@ -33,7 +33,7 @@ Here is list of components that are used in the above experiences.
 - [material-values](https://github.com/akbartus/A-Frame-Component-GLTF-Manipulator/issues/2) (new, used for color selector)
 - media-frame (new)
 - move-to-waypoint (new)
-- [networked-aframe](https://github.com/networked-aframe/networked-aframe) ([43+ contributions](https://github.com/networked-aframe/networked-aframe/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin)) with [naf-janus-adapter](https://github.com/networked-aframe/naf-janus-adapter) ([17+ contributions](https://github.com/networked-aframe/naf-janus-adapter/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
+- [networked-aframe](https://github.com/networked-aframe/networked-aframe) ([43+ contributions](https://github.com/networked-aframe/networked-aframe/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin)) with [naf-janus-adapter](https://github.com/networked-aframe/naf-janus-adapter) ([17+ contributions](https://github.com/networked-aframe/naf-janus-adapter/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin)) / [janus-plugin-sfu](https://github.com/networked-aframe/janus-plugin-sfu) ([4+ contributions](https://github.com/networked-aframe/janus-plugin-sfu/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - networked-video-source (heavily modified, for screen share on a 2d media-frame)
 - object-info-panel (new)
 - open-modal-on (new)
