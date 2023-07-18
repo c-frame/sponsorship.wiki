@@ -59,6 +59,7 @@ Note that some new components may depend on a solidjs signal used with the UI so
 
 About the UI part:
 - [Create a web component to show connected users](https://github.com/networked-aframe/networked-aframe/issues/423) and more...
+- Dynamically generated QR codes you see in info panel is using the excellent [Nayuki's qrcode generator](https://www.nayuki.io/page/qr-code-generator-library) typescript library.
 
 The long term idea is to have a monthly or annual subscription on my platform to easily create an A-Frame experience with [aframe-editor](https://github.com/c-frame/aframe-editor) and a set of curated aframe components at your disposal. I'll write a list of what is currently available on my platform with documentation when I'll have the editor with save and export working.
 
