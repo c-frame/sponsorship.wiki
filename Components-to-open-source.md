@@ -12,7 +12,7 @@ Here is list of components that are used in the above experiences.
 - [animation-mixer](https://github.com/c-frame/aframe-extras)
 - attach-to-bone (new)
 - attach-to-mediaframe (new)
-- audio-analyzer (new, modified hubs code)
+- audio-analyzer (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/13))
 - billboard (new)
 - change-room (new)
 - change-scene (new)
@@ -47,11 +47,11 @@ Here is list of components that are used in the above experiences.
 - scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
 - [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([7+ contributions in aframe-xr-boilerplate repo](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin),  [sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
-- simple-water (new, hubs code)
+- simple-water (new, [hubs code](https://github.com/c-frame/sponsorship/issues/14))
 - [sphere-collider](https://github.com/c-frame/aframe-extras/tree/master) used to exit VR with hands
 - [stereo](https://github.com/oscarmarinmiro/aframe-stereo-component) (used via the load360onclick component, supports also stereo image top/bottom, [see changes](https://github.com/oscarmarinmiro/aframe-stereo-component/pulls/vincentfretin))
 - teleporter (new)
-- uv-scroll (new, modified hubs code)
+- uv-scroll (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/15))
 - vox-model (new)
 - waypoint (new)
 
