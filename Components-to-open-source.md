@@ -55,7 +55,7 @@ Here is list of components that are used in the above experiences.
 - vox-model (new)
 - waypoint (new)
 
-Note that some new components may depend on a solidjs signal used with the UI so may not be easily open sourced in a separate repo.
+Note that some new components may depend on a [solidjs](https://aframe.wiki/en/#!pages/solidjs.md) signal used with the UI so may not be easily open sourced in a separate repo.
 
 About the UI part:
 - [Create a web component to show connected users](https://github.com/networked-aframe/networked-aframe/issues/423) and more...
