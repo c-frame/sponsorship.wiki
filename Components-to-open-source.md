@@ -61,6 +61,10 @@ About the UI part:
 - [Create a web component to show connected users](https://github.com/networked-aframe/networked-aframe/issues/423) and more...
 - Dynamically generated QR codes you see in info panel is using the excellent [Nayuki's qrcode generator](https://www.nayuki.io/page/qr-code-generator-library) typescript library.
 
+Models:
+- Scene and lights baking with [blender](https://www.blender.org/) and [hubs-blender-exporter](https://github.com/MozillaReality/hubs-blender-exporter)
+- Avatars fullbody are [AvatarSDK](https://avatarsdk.com) MetaPerson 1.0 
+
 The long term idea is to have a monthly or annual subscription on my platform to easily create an A-Frame experience with [aframe-editor](https://github.com/c-frame/aframe-editor) and a set of curated aframe components at your disposal. I'll write a list of what is currently available on my platform with documentation when I'll have the editor with save and export working.
 
 Some advanced features (multiusers with a sfu (currently janus but [livekit with server audio recording soon](https://github.com/c-frame/sponsorship/issues/10)), ai agents with gpt-3.5 and soon gpt-4 with [coqui-tts](https://github.com/c-frame/sponsorship/issues/9), e-learning features, realistic avatars, specialized assets library, blender server baking of your scene) would require a subscription and be hosted on my platform. If you don't need those features, that would be the Free tier (with limited multiusers and limited storage, tts via speechSynthesis api so not working in VR).
