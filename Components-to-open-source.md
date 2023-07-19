@@ -12,7 +12,7 @@ Here is list of components that are used in the above experiences.
 - [animation-mixer](https://github.com/c-frame/aframe-extras)
 - attach-to-bone (new)
 - attach-to-mediaframe (new)
-- audio-analyzer (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/13))
+- networked-audio-analyser (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/13))
 - billboard (new)
 - change-room (new)
 - change-scene (new)
