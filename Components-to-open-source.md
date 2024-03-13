@@ -13,16 +13,16 @@ Here is list of components that are used in the above experiences.
 - attach-to-bone (new)
 - attach-to-mediaframe (new)
 - networked-audio-analyser (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/13))
-- billboard (new)
+- billboard (new but different than hubs billboard component)
 - change-room (new)
 - change-scene (new)
 - close-modal-on (new)
 - [cursor-teleport](https://github.com/c-frame/aframe-cursor-teleport) ([3+ contributions](https://github.com/c-frame/aframe-cursor-teleport/issues?q=is%3Aissue+is%3Aclosed+author%3Avincentfretin) with [additional changes to sponsor](https://github.com/c-frame/aframe-cursor-teleport/issues))
 - [environment](https://github.com/supermedium/aframe-environment-component) ([9 contributions](https://github.com/supermedium/aframe-environment-component/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
-- environment-settings (new)
+- [environment-settings](https://github.com/c-frame/aframe-gltf-model-plus) (new)
 - [event-set](https://github.com/supermedium/superframe/tree/master/components/event-set) ([1 contribution](https://github.com/supermedium/superframe/pulls?q=is%3Apr+author%3Avincentfretin+is%3Aclosed+event-set))
 - [exit-on](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/blob/49bc9904b47cef4d456ce154c0a98f239cf55983/main.js#L69-L81), used to exit VR with hands
-- gltf-model-plus (gtlf-model is an alias to it), [modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint (my own implementation), nav-mesh (using simple-navmesh-constraint), media-frame (my own implementation), uv-scroll (hubs code modified to work with aframe system), loop-animation (simplified hubs implementation), environment-settings (my own implementation with some hubs code), lightmaps and reflection-probe (hubs code + hubs threejs patch). The waypoint, media-frame, uv-scroll, loop-animation components are used directly on a threejs node and aframe API compatibility is done via a FakeEntity object attached to node.el, no a-entity DOM element or intermediate THREE.Group is created. See [Blender hubs components compatibility](https://github.com/c-frame/sponsorship/wiki/Blender-hubs-components-compatibility).
+- [gltf-model-plus](https://github.com/c-frame/aframe-gltf-model-plus) (gtlf-model is an alias to it), [modified to clean up resources](https://aframe.wiki/en/#!pages/memory.md), supports loading some hubs extensions like waypoint (my own implementation), nav-mesh (using simple-navmesh-constraint), media-frame (my own implementation), uv-scroll (hubs code modified to work with aframe system), loop-animation (simplified hubs implementation), environment-settings (my own implementation with some hubs code), lightmaps and reflection-probe (hubs code + hubs threejs patch). Some components like uv-scroll, loop-animation are used directly on a threejs node and aframe API compatibility is done via a FakeEntity object attached to node.el, no a-entity DOM element or intermediate THREE.Group is created. See [Blender hubs components compatibility](https://github.com/c-frame/sponsorship/wiki/Blender-hubs-components-compatibility).
 - [handy-controls](https://github.com/AdaRoseCannon/handy-work) ([1 contribution](https://github.com/AdaRoseCannon/handy-work/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - [haptics](https://github.com/supermedium/superframe/tree/master/components/haptics) (with a change to support handy-controls, using it on htmlmesh buttons on hover) ([1 contribution](https://github.com/supermedium/superframe/pulls?q=is%3Apr+haptics+is%3Aclosed+author%3Avincentfretin))
 - [htmlmesh](https://github.com/AdaRoseCannon/aframe-htmlmesh) (with all my draft PRs, you can sponsor me so I can finish the [hover PR](https://github.com/c-frame/sponsorship/issues/11) and the [text wrapping PR](https://github.com/c-frame/sponsorship/issues/12))
@@ -31,7 +31,7 @@ Here is list of components that are used in the above experiences.
 - load360onclick (new)
 - [look-at](https://github.com/supermedium/superframe/tree/master/components/look-at)
 - [material-values](https://github.com/akbartus/A-Frame-Component-GLTF-Manipulator/issues/2) (new, used for color selector)
-- media-frame (new)
+- [media-frame](https://github.com/c-frame/aframe-gltf-model-plus) (new)
 - move-to-waypoint (new)
 - [networked-aframe](https://github.com/networked-aframe/networked-aframe) ([43+ contributions](https://github.com/networked-aframe/networked-aframe/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin)) with [naf-janus-adapter](https://github.com/networked-aframe/naf-janus-adapter) ([17+ contributions](https://github.com/networked-aframe/naf-janus-adapter/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin)) / [janus-plugin-sfu](https://github.com/networked-aframe/janus-plugin-sfu) ([4+ contributions](https://github.com/networked-aframe/janus-plugin-sfu/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin))
 - networked-video-source (heavily modified, for screen share on a 2d media-frame)
@@ -47,13 +47,13 @@ Here is list of components that are used in the above experiences.
 - scene-switcher (new, dynamically load another scene without disconnecting the users in the room, with async loading of gtlf-model including a model-loader component that shows a blue flame with particle-fire)
 - shortcuts (new)
 - [simple-navmesh-constraint](https://github.com/AdaRoseCannon/aframe-xr-boilerplate#simple-navmesh-constraintjs) ([7+ contributions to aframe-xr-boilerplate repo](https://github.com/AdaRoseCannon/aframe-xr-boilerplate/pulls?q=is%3Apr+is%3Aclosed+author%3Avincentfretin),  [sponsor creating a separate repo](https://github.com/c-frame/sponsorship/issues/6))
-- simple-water (new, [hubs code](https://github.com/c-frame/sponsorship/issues/14))
+- [simple-water](https://github.com/c-frame/aframe-gltf-model-plus) ([hubs code](https://github.com/c-frame/sponsorship/issues/14))
 - [sphere-collider](https://github.com/c-frame/aframe-extras/tree/master) used to exit VR with hands
 - [stereo](https://github.com/oscarmarinmiro/aframe-stereo-component) (used via the load360onclick component, supports also stereo image top/bottom, [see changes](https://github.com/oscarmarinmiro/aframe-stereo-component/pulls/vincentfretin))
 - teleporter (new)
-- uv-scroll (new, [modified hubs code](https://github.com/c-frame/sponsorship/issues/15))
+- [uv-scroll](https://github.com/c-frame/aframe-gltf-model-plus) ([modified hubs code](https://github.com/c-frame/sponsorship/issues/15))
 - vox-model (new)
-- waypoint (new)
+- [waypoint](https://github.com/c-frame/aframe-gltf-model-plus) (new)
 
 Note that some new components may depend on a [solidjs](https://aframe.wiki/en/#!pages/solidjs.md) signal used with the UI so may not be easily open sourced in a separate repo.
 
